@@ -88,7 +88,7 @@
     "file-loader": "^1.1.11",
     "fresh": "^0.5.2",
     "fs-extra": "^5.0.0",
-    "glob": "^7.1.2",
+    "glob": "^7.2.0",
     "hash-sum": "^1.0.2",
     "html-minifier": "^4.0.0",
     "html-webpack-plugin": "^5.5.0",
